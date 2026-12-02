@@ -1,0 +1,18 @@
+# Dimensional Blade configuration
+rift:
+  duration-seconds: 15        # how long a rift stays open
+  cooldown-seconds: 45        # Dimensional Rift cooldown
+  allow-other-players: false  # can other players walk into your rift?
+  speed-seconds: 3            # Speed I after teleporting (Dimensional Resonance)
+
+ultimate:
+  required-rift-uses: 3       # successful rift teleports needed
+  consume-uses: true          # true = ultimate spends the uses, false = one-time unlock
+  cooldown-seconds: 100
+  radius: 8.0
+  duration-seconds: 5
+  tick-damage: 2.0            # damage dealt every 0.5s to enemies caught inside
+  final-damage: 8.0           # damage when the rift implodes
+  hit-players: true           # can the ultimate hurt other players?
+
+max-saved-destinations: 45

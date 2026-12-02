@@ -1,0 +1,21 @@
+name: DimensionalBlade
+version: 1.0.0
+main: com.dimensionalblade.DimensionalBladePlugin
+api-version: '1.21.11'
+description: A Netherite sword that tears rifts through reality.
+author: You
+commands:
+  dimblade:
+    description: Dimensional Blade admin/utility command
+    usage: /dimblade <give|set|reload>
+    aliases: [dblade]
+permissions:
+  dimensionalblade.use:
+    description: Allows using the Dimensional Blade
+    default: true
+  dimensionalblade.give:
+    description: Allows giving the Dimensional Blade
+    default: op
+  dimensionalblade.reload:
+    description: Allows reloading the config
+    default: op
