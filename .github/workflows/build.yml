@@ -13,10 +13,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-          cache: maven
       - name: Build
-        run: mvn -B clean package
+        run: |
+          POM=$(find . -name pom.xml -not -path '*/target/*' | head -1)
+          echo "Found pom at: $POM"
+          cd "$(dirname "$POM")"
+          mvn -B clean package
       - uses: actions/upload-artifact@v4
         with:
           name: DimensionalBlade-jar
-          path: target/DimensionalBlade-*.jar
+          path: '**/target/DimensionalBlade-*.jar'
